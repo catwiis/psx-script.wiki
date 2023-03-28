@@ -1,0 +1,1 @@
+https://github.com/catwiis/psx-script.wiki.git
